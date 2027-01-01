@@ -1,6 +1,6 @@
 import React from 'react';
 import './Footer.css';
-import myPhoto from './my_photo.jpg'; // 👈 የእርስዎ ፎቶ እዚህ ፎልደር ውስጥ መኖሩን ያረጋግጡ
+import myPhoto from './my_photo1.jpg'; // 👈 የእርስዎ ፎቶ እዚህ ፎልደር ውስጥ መኖሩን ያረጋግጡ
 
 function Footer() {
   return (
@@ -13,7 +13,7 @@ function Footer() {
           <div className="footer-avatar-container">
             <img 
               src={myPhoto} 
-              alt="Mamaru Anmaw" 
+              alt="Melkmamu Shiferaw" 
               className="footer-profile-img" 
               onError={(e) => {
                 // ፎቶው ካልተገኘ ዲፎልት አምሳያ (Placeholder) እንዲተካ
@@ -32,17 +32,17 @@ function Footer() {
         <div className="footer-contact-info">
           <div className="contact-item">
             <span className="contact-icon">📧</span>
-            <a href="mailto:anmawumamaru7@gmail.com">anmawumamaru7@gmail.com</a>
+            <a href="mailto:mllhaile605@gmail.com">mllhaile605@gmail.com</a>
           </div>
           <div className="contact-item">
             <span className="contact-icon">📞</span>
-            <a href="tel:+251989860376">+251 989 860 376</a>
+            <a href="tel:+251946199845">+251 956 199 845</a>
           </div>
         </div>
 
         {/* የቀኝ ክፍል፦ የባለቤትነት መብት ማረጋገጫ */}
         <div className="footer-copyright-box">
-          <p>© {new Date().getFullYear()} <span>MAX TECHNOLOGY</span>. All Rights Reserved.</p>
+          <p>© {new Date().getFullYear()} <span>mll TECHNOLOGY</span>. All Rights Reserved.</p>
           
         </div>
 
